@@ -26,3 +26,4 @@ console.log("index of 50 is : ",num1)
 
 let isavailable=num.includes(8)
 console.log("is number included: ",isavailable)
+
