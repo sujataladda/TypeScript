@@ -32,17 +32,20 @@ console.log("original array is :", n1)
 
 let doublednum=n1.map((element)=> 2*element)
 
-console.log(doublednum)
+console.log("Doubled number after applying map method: ",doublednum)
 
 //filter() method creates a new arry with all elements that pass/satisfy the function
 // returns same or less element compared with original array
 
 let filteredarray=n1.filter((num)=>num%2==0)
 
-console.log(filteredarray)
+console.log("Even numbers after applying filter method: ",filteredarray)
 
 //returna number which is gerater than 2
 
+
+let filteredarr2=n1.filter((element)=>element%2!=0)
+console.log("odd numbers after applying fileter: ",filteredarr2)
 let greaternum=n1.filter((num)=>num>2)
 
-console.log(greaternum)
+console.log("status after applying filter method is: ",greaternum)
