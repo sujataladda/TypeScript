@@ -49,3 +49,58 @@ console.log("odd numbers after applying fileter: ",filteredarr2)
 let greaternum=n1.filter((num)=>num>2)
 
 console.log("status after applying filter method is: ",greaternum)
+
+
+//reduce()  applies a function on every element and returns a single value
+//array.reduce(function(accumulator,currentvalue, index,array){})
+
+//eg  calculate the total of array numbers
+
+//without reduce method
+
+let numarr:number[]=[1,3,5,7,10]
+
+let total=0;
+
+for(let i=0;i<numarr.length;i++)
+{
+    total=total+numarr[i];
+}
+
+console.log("total of arrya numbsre is :", total)
+
+
+console.log("***************using Reduce() method************")
+
+let reducearray=numarr.reduce((total1,element)=>
+    { return total1+element},0)/*here 0 is default value 
+of total if we starting from 0 no need to give but if 
+we want to assign value in that case we need to use it*/
+
+console.log("array tgotal after applying reduce method is: ", reducearray)
+
+
+//some() - checks if condition is satisfied
+//returns true if at least one element passes the condition else false
+//syntax  array.some(function(currentvalue, index, array()))
+
+//return type is boolean
+
+
+console.log("***********implementation of some()************")
+
+let hasnegative=numarr.some((element)=>element<0)
+
+console.log(hasnegative)
+
+let haspositive=numarr.some((element)=>element>0)
+
+console.log(haspositive)
+
+
+//every() is opposite to some
+
+console.log("************* implementation of some **************")
+
+let allnumgreaterthan1=numarr.every((element)=>element>=1)
+console.log(allnumgreaterthan1)
